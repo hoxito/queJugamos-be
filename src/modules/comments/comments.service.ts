@@ -1,5 +1,6 @@
 import { Injectable } from "@nestjs/common";
 import { CreateCommentDto } from "../games/dto/create-comment.dto";
+import { gameCommentsCacheKey } from "../games/games.cache-keys";
 import { GamesService } from "../games/games.service";
 import { PrismaService } from "../prisma/prisma.service";
 import { RedisCacheService } from "../redis/redis-cache.service";
@@ -28,7 +29,7 @@ export class CommentsService {
   }
 
   async list(slug: string) {
-    const cacheKey = `games:comments:${slug}`;
+    const cacheKey = gameCommentsCacheKey(slug);
     const cached = await this.cache.getJson(cacheKey);
     if (cached) return cached;
 

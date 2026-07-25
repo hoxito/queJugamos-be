@@ -9,6 +9,7 @@ import { ModerateGameDto } from "./dto/moderate-game.dto";
 import { QueryGamesDto } from "./dto/query-games.dto";
 import { UpdateGameDto } from "./dto/update-game.dto";
 import { GameStatus, RequirementType } from "./domain/game.enums";
+import { gameCommentsCacheKey, GAMES_CACHE_PATTERNS } from "./games.cache-keys";
 
 const gameInclude = {
   materials: { include: { material: true } },
@@ -434,11 +435,11 @@ export class GamesService {
   }
 
   async invalidateGameCaches(slug?: string) {
-    await this.cache.deleteByPattern("games:query:*");
-    await this.cache.deleteByPattern("games:filters:*");
-    await this.cache.deleteByPattern("games:detail:*");
+    await this.cache.deleteByPattern(GAMES_CACHE_PATTERNS.query);
+    await this.cache.deleteByPattern(GAMES_CACHE_PATTERNS.filters);
+    await this.cache.deleteByPattern(GAMES_CACHE_PATTERNS.detail);
     if (slug) {
-      await this.cache.del(`games:comments:${slug}`);
+      await this.cache.del(gameCommentsCacheKey(slug));
     }
   }
 }

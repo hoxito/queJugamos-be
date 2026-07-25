@@ -10,6 +10,7 @@ import { GameDetailDto, GameFiltersDto, PaginatedGamesDto } from "./dto/game-res
 import { ModerateGameDto } from "./dto/moderate-game.dto";
 import { QueryGamesDto } from "./dto/query-games.dto";
 import { UpdateGameDto } from "./dto/update-game.dto";
+import { GAMES_CACHE_NAMESPACES } from "./games.cache-keys";
 import { GamesService } from "./games.service";
 
 @ApiTags("games")
@@ -20,7 +21,7 @@ export class GamesController {
   @Get()
   @ApiOkResponse({ type: PaginatedGamesDto })
   @RedisCached({
-    namespace: "games:query",
+    namespace: GAMES_CACHE_NAMESPACES.query,
     ttlSeconds: 60,
     ttlSecondsEnv: "GAMES_QUERY_CACHE_TTL_SECONDS",
     maxEntriesEnv: "GAMES_QUERY_CACHE_MAX_ENTRIES",
@@ -33,7 +34,7 @@ export class GamesController {
   @Post("query")
   @ApiOkResponse({ type: PaginatedGamesDto })
   @RedisCached({
-    namespace: "games:query",
+    namespace: GAMES_CACHE_NAMESPACES.query,
     ttlSeconds: 60,
     ttlSecondsEnv: "GAMES_QUERY_CACHE_TTL_SECONDS",
     maxEntriesEnv: "GAMES_QUERY_CACHE_MAX_ENTRIES",
@@ -46,7 +47,7 @@ export class GamesController {
   @Get("filters")
   @ApiOkResponse({ type: GameFiltersDto })
   @RedisCached({
-    namespace: "games:filters",
+    namespace: GAMES_CACHE_NAMESPACES.filters,
     ttlSeconds: 300,
     ttlSecondsEnv: "GAMES_FILTERS_CACHE_TTL_SECONDS",
     maxEntriesEnv: "GAMES_FILTERS_CACHE_MAX_ENTRIES",
@@ -102,7 +103,7 @@ export class GamesController {
   @Get(":slug")
   @ApiOkResponse({ type: GameDetailDto })
   @RedisCached({
-    namespace: "games:detail",
+    namespace: GAMES_CACHE_NAMESPACES.detail,
     ttlSeconds: 120,
     ttlSecondsEnv: "GAMES_DETAIL_CACHE_TTL_SECONDS",
     maxEntriesEnv: "GAMES_DETAIL_CACHE_MAX_ENTRIES",

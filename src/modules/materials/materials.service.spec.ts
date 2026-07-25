@@ -1,6 +1,7 @@
 import { describe, it } from "node:test";
 import * as assert from "node:assert/strict";
 import { MaterialKind } from "../games/domain/game.enums";
+import { MATERIALS_CACHE_KEYS } from "./materials.cache-keys";
 import { MaterialsService } from "./materials.service";
 
 describe("MaterialsService.create", () => {
@@ -25,6 +26,6 @@ describe("MaterialsService.create", () => {
       update: { name: "Paper", kind: MaterialKind.Paper, aliases: ["sheet"] },
       create: { name: "Paper", slug: "paper", kind: MaterialKind.Paper, aliases: ["sheet"] }
     });
-    assert.equal(cacheKey, "materials:list");
+    assert.equal(cacheKey, MATERIALS_CACHE_KEYS.list);
   });
 });

@@ -3,6 +3,7 @@ import { toSlug } from "../../common/slug";
 import { PrismaService } from "../prisma/prisma.service";
 import { RedisCacheService } from "../redis/redis-cache.service";
 import { CreateMaterialDto } from "./dto/create-material.dto";
+import { MATERIALS_CACHE_KEYS } from "./materials.cache-keys";
 
 @Injectable()
 export class MaterialsService {
@@ -12,7 +13,7 @@ export class MaterialsService {
   ) {}
 
   async list() {
-    const cacheKey = "materials:list";
+    const cacheKey = MATERIALS_CACHE_KEYS.list;
     const cached = await this.cache.getJson(cacheKey);
     if (cached) return cached;
 
@@ -40,7 +41,7 @@ export class MaterialsService {
         aliases: dto.aliases ?? []
       }
     });
-    await this.cache.del("materials:list");
+    await this.cache.del(MATERIALS_CACHE_KEYS.list);
     return material;
   }
 }

@@ -2,6 +2,10 @@ import * as assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import { RedisCacheService } from "./redis-cache.service";
 
+const INVALID_JSON_CACHE_KEY = "games:filters:bad";
+const UNAVAILABLE_CACHE_KEY = "games:filters:any";
+const FILTERS_CACHE_PATTERN = "games:filters:*";
+
 function redisStub(overrides: Record<string, unknown>) {
   return {
     status: "ready",
@@ -31,10 +35,10 @@ describe("RedisCacheService", () => {
       }) as never
     );
 
-    const value = await service.getJson("games:filters:bad");
+    const value = await service.getJson(INVALID_JSON_CACHE_KEY);
 
     assert.equal(value, null);
-    assert.deepEqual(deletedKeys, ["games:filters:bad"]);
+    assert.deepEqual(deletedKeys, [INVALID_JSON_CACHE_KEY]);
   });
 
   it("treats Redis connection failures as cache misses", async () => {
@@ -45,8 +49,8 @@ describe("RedisCacheService", () => {
       }) as never
     );
 
-    await assert.doesNotReject(() => service.getJson("games:filters:any"));
-    assert.equal(await service.getJson("games:filters:any"), null);
+    await assert.doesNotReject(() => service.getJson(UNAVAILABLE_CACHE_KEY));
+    assert.equal(await service.getJson(UNAVAILABLE_CACHE_KEY), null);
   });
 
   it("does not throw when pattern deletion scan fails", async () => {
@@ -56,6 +60,6 @@ describe("RedisCacheService", () => {
       }) as never
     );
 
-    await assert.doesNotReject(() => service.deleteByPattern("games:filters:*"));
+    await assert.doesNotReject(() => service.deleteByPattern(FILTERS_CACHE_PATTERN));
   });
 });

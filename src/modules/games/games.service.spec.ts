@@ -2,6 +2,7 @@ import { describe, it } from "node:test";
 import * as assert from "node:assert/strict";
 import { GamesService } from "./games.service";
 import { Difficulty, GameStatus, RequirementType } from "./domain/game.enums";
+import { gameCommentsCacheKey, GAMES_CACHE_PATTERNS } from "./games.cache-keys";
 
 const material = (slug: string) => ({
   materialId: slug,
@@ -220,5 +221,32 @@ describe("GamesService.findBySlug", () => {
       slug: "werewolf",
       deletedAt: null
     });
+  });
+});
+
+describe("GamesService.invalidateGameCaches", () => {
+  it("invalidates catalog, filter, detail and comments cache keys", async () => {
+    const deletedPatterns: string[] = [];
+    const deletedKeys: string[] = [];
+    const cache = {
+      deleteByPattern: (pattern: string) => {
+        deletedPatterns.push(pattern);
+        return Promise.resolve();
+      },
+      del: (key: string) => {
+        deletedKeys.push(key);
+        return Promise.resolve();
+      }
+    };
+    const service = new GamesService({} as never, cache as never);
+
+    await service.invalidateGameCaches("chess");
+
+    assert.deepEqual(deletedPatterns, [
+      GAMES_CACHE_PATTERNS.query,
+      GAMES_CACHE_PATTERNS.filters,
+      GAMES_CACHE_PATTERNS.detail
+    ]);
+    assert.deepEqual(deletedKeys, [gameCommentsCacheKey("chess")]);
   });
 });

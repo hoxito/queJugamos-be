@@ -147,6 +147,7 @@ Base references:
 
 - Write strict, typed TypeScript. Avoid `any`; if unavoidable, limit its scope and explain why.
 - Keep functions focused on one responsibility.
+- Do not scatter magic constants such as cache keys, cache namespaces, external error codes, role names, statuses, limits, or repeated semantic strings. Put them in a named constant at the top of the file when they are strictly local, in a module-level constants file when they belong to one module, or in `src/common` when multiple modules share them.
 - Use NestJS HTTP errors (`BadRequestException`, `NotFoundException`, etc.) at the HTTP boundary or application layer.
 - Centralize configuration in `ConfigModule`/`ConfigService`.
 - Avoid business logic in decorators, pipes, or interceptors; those pieces should stay small and cross-cutting.

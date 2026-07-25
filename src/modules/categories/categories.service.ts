@@ -2,6 +2,7 @@ import { Injectable } from "@nestjs/common";
 import { toSlug } from "../../common/slug";
 import { PrismaService } from "../prisma/prisma.service";
 import { RedisCacheService } from "../redis/redis-cache.service";
+import { CATEGORIES_CACHE_KEYS } from "./categories.cache-keys";
 import { CreateCategoryDto } from "./dto/create-category.dto";
 
 @Injectable()
@@ -12,7 +13,7 @@ export class CategoriesService {
   ) {}
 
   async list() {
-    const cacheKey = "categories:list";
+    const cacheKey = CATEGORIES_CACHE_KEYS.list;
     const cached = await this.cache.getJson(cacheKey);
     if (cached) return cached;
 
@@ -36,7 +37,7 @@ export class CategoriesService {
         slug
       }
     });
-    await this.cache.del("categories:list");
+    await this.cache.del(CATEGORIES_CACHE_KEYS.list);
     return category;
   }
 }

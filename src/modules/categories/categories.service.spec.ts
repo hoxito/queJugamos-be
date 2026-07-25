@@ -1,5 +1,6 @@
 import { describe, it } from "node:test";
 import * as assert from "node:assert/strict";
+import { CATEGORIES_CACHE_KEYS } from "./categories.cache-keys";
 import { CategoriesService } from "./categories.service";
 
 describe("CategoriesService.create", () => {
@@ -24,6 +25,6 @@ describe("CategoriesService.create", () => {
       update: { name: "Quick Play" },
       create: { name: "Quick Play", slug: "quick-play" }
     });
-    assert.equal(cacheKey, "categories:list");
+    assert.equal(cacheKey, CATEGORIES_CACHE_KEYS.list);
   });
 });
