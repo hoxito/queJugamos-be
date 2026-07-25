@@ -126,6 +126,104 @@
       }
     ]
   },
+  "monopoly": {
+    "summaryMd": "A property trading game where players buy, rent, trade and develop spaces while trying to bankrupt opponents.",
+    "rulesSourceUrl": "https://instructions.hasbro.com/en-gb/instruction/monopoly-game",
+    "sourceLabel": "Hasbro: Monopoly Game instructions",
+    "sourceLicenseLabel": "External publisher reference; rules text is original project wording",
+    "rulesMd": "## Objective\nWin by being the last player who has not gone bankrupt. Players earn money by buying properties, collecting rent, completing color groups, building houses and hotels, and making favorable trades.\n\n## Materials\nUse the Monopoly board, two dice, player tokens, Title Deed cards, Chance cards, Community Chest cards, houses, hotels and Monopoly money. Choose one player to act as banker.\n\n## Setup\nPlace Chance and Community Chest cards face down on their spaces. Each player chooses a token and places it on GO. Give each player the starting cash for the edition being used. The bank keeps the remaining cash, Title Deeds, houses and hotels.\n\n## Turn\nOn your turn, roll both dice and move clockwise that many spaces. Resolve the space where you land. If you roll doubles, resolve the move and then take another turn. If you roll doubles three times in a row, go directly to Jail.\n\n## Buying Property\nWhen you land on an unowned property, railroad or utility, you may buy it from the bank for the printed price. If you do not buy it, use the auction rule for the edition being played, usually selling it to the highest bidder.\n\n## Paying Rent\nWhen you land on a property owned by another player, pay rent according to its Title Deed. Rent changes when the owner has a complete color group, houses or a hotel. Railroads and utilities use their own rent rules.\n\n## Color Groups And Building\nOwning every property in a color group creates a monopoly. You may build houses on that group according to the Title Deed costs. Houses must usually be built evenly across the color group: you cannot build a second house on one property until every property in that group has one. After four houses on a property, you may replace them with a hotel if hotels are available.\n\n## Chance And Community Chest\nWhen you land on one of these spaces, draw the top card from that deck, follow its instruction, then return or keep it according to the card text. Some cards move your token, collect or pay money, or send you to Jail.\n\n## Jail\nYou go to Jail if you land on Go To Jail, draw a card that sends you there, or roll doubles three times in one turn sequence. While in Jail, you may try to roll doubles, use or buy a Get Out of Jail Free card, or pay the required fine according to the edition rules. Being in Jail does not stop you from collecting rent.\n\n## Free Parking And Taxes\nIncome Tax, Luxury Tax and other payment spaces are paid as directed by the board or card. Free Parking has no reward unless the group chooses a house rule before the game starts.\n\n## Trading\nPlayers may trade cash, properties and Get Out of Jail Free cards with each other by mutual agreement. Houses and hotels are not traded directly; sell buildings back to the bank first if the trade requires it.\n\n## Mortgages\nA player may mortgage an undeveloped property to receive the mortgage value from the bank. A mortgaged property cannot collect rent. To unmortgage it, pay the mortgage value plus the required interest. Properties in a color group cannot be mortgaged while any property in that group still has houses or a hotel.\n\n## Bankruptcy\nIf you owe more than you can pay, raise money by selling buildings, mortgaging property or trading. If you still cannot pay, you are bankrupt. If the debt is owed to another player, your remaining assets usually go to that player. If the debt is owed to the bank, your assets return to the bank or are auctioned according to the edition rules.\n\n## End Of Game\nThe game ends when only one player remains solvent. For shorter games, agree before play on a time limit or on the official short-game rules for the edition.",
+    "materialRequirements": {
+      "board": { "quantity": 1, "notes": "Use the Monopoly game board." },
+      "tokens": { "quantity": 1, "notes": "Use player tokens plus houses, hotels and ownership markers from the set." },
+      "dice": { "quantity": 2, "notes": "Use two six-sided dice." },
+      "cards": { "quantity": 1, "notes": "Use Title Deed, Chance and Community Chest cards." },
+      "money": { "quantity": 1, "notes": "Use the Monopoly money pack or compatible play money." }
+    },
+    "assets": [
+      {
+        "kind": "other",
+        "publicUrl": "https://instructions.hasbro.com/en-gb/instruction/monopoly-game",
+        "sourceUrl": "https://instructions.hasbro.com/en-gb/instruction/monopoly-game",
+        "credit": "Hasbro",
+        "licenseLabel": "External publisher reference",
+        "contentType": "text/html",
+        "altText": "Monopoly publisher instructions reference",
+        "sortOrder": 100
+      }
+    ]
+  },
+  "scrabble": {
+    "summaryMd": "A crossword word game where players place letter tiles to score words on premium board spaces.",
+    "rulesSourceUrl": "https://instructions.hasbro.com/en-us/instruction/scrabble-board-game",
+    "sourceLabel": "Hasbro: Scrabble Board Game instructions",
+    "sourceLicenseLabel": "External publisher reference; rules text is original project wording",
+    "materials": ["letter-tiles", "board", "bags", "paper", "pen"],
+    "rulesMd": "## Objective\nScore the most points by placing valid words on the board in crossword style. Points come from letter values, premium squares, multiple words created on a single play and the 50-point bonus for using all seven tiles in one turn.\n\n## Materials\nUse the Scrabble board, 100 letter tiles including blanks, tile racks, a tile bag and a score sheet. Agree on the dictionary or word list before the game starts.\n\n## Setup\nPut all tiles in the bag. Each player draws one tile; the player closest to A starts, with blanks usually beating any letter. Return those tiles to the bag, mix, then each player draws seven tiles for their rack.\n\n## First Move\nThe first word must cover the center star. It must be at least two letters long and be placed horizontally or vertically, not diagonally. The center star counts as a double word score for that first play.\n\n## Turn Options\nOn your turn, either play one or more tiles, exchange tiles if enough tiles remain in the bag, or pass. After playing or exchanging, draw back up to seven tiles if the bag has enough tiles.\n\n## Placing Words\nAll tiles placed on a turn must be in one row or one column with no gaps between them. The play must connect to the existing board after the first move. Every horizontal and vertical word formed by the placement must be valid.\n\n## Scoring A Play\nAdd the face values of all letters in every new word formed. Letter premium squares multiply only the tile placed on them. Word premium squares multiply the whole word. If a new tile creates multiple words, score each new word. Premium squares apply only on the turn when a tile is first placed on them.\n\n## Blanks\nA blank tile may represent any letter chosen by the player when it is played. It remains that letter for the rest of the game and has a value of zero points, even when placed on a premium letter square.\n\n## Bingo Bonus\nIf a player uses all seven tiles from their rack in one play, add 50 bonus points after calculating the word score.\n\n## Exchanging Tiles\nInstead of playing a word, a player may exchange some or all rack tiles if at least seven tiles remain in the bag. The exchanged tiles are placed aside, the same number of replacement tiles is drawn, and then the discarded tiles are returned to the bag. Exchanging scores zero and ends the turn.\n\n## Passing\nA player may pass and score zero for the turn. Multiple consecutive scoreless turns can end the game by house or tournament rule, so agree on the limit before starting if using that condition.\n\n## Challenges\nIf using challenges, another player may challenge a play before the next turn begins. Check all words formed by that play. If any challenged word is invalid, remove the play and the player scores zero for that turn. If all words are valid, keep the play and apply the agreed challenge penalty.\n\n## End Of Game\nThe game ends when one player has played all tiles from their rack and the bag is empty, or when the agreed scoreless-turn condition occurs. Subtract each player's unplayed tile values from their score. If a player emptied their rack, add the opponents' remaining tile values to that player's score. Highest final score wins.",
+    "materialRequirements": {
+      "letter-tiles": { "quantity": 100, "notes": "Use the full letter tile set, including blank tiles." },
+      "board": { "quantity": 1, "notes": "Use the Scrabble premium-square board." },
+      "bags": { "quantity": 1, "notes": "Use an opaque bag for random tile draws." },
+      "paper": { "quantity": 1, "notes": "Use a score sheet." },
+      "pen": { "quantity": 1, "notes": "Use a pen or pencil for scoring." }
+    },
+    "assets": [
+      {
+        "kind": "other",
+        "publicUrl": "https://instructions.hasbro.com/en-us/instruction/scrabble-board-game",
+        "sourceUrl": "https://instructions.hasbro.com/en-us/instruction/scrabble-board-game",
+        "credit": "Hasbro",
+        "licenseLabel": "External publisher reference",
+        "contentType": "text/html",
+        "altText": "Scrabble publisher instructions reference",
+        "sortOrder": 100
+      },
+      {
+        "kind": "other",
+        "publicUrl": "https://hasbro-new.custhelp.com/app/answers/detail/a_id/180/~/when-playing-scrabble%2C-how-do-you-challenge-a-word%3F-when-can-a-player",
+        "sourceUrl": "https://hasbro-new.custhelp.com/app/answers/detail/a_id/180/~/when-playing-scrabble%2C-how-do-you-challenge-a-word%3F-when-can-a-player",
+        "credit": "Hasbro Consumer Care",
+        "licenseLabel": "External publisher support reference",
+        "contentType": "text/html",
+        "altText": "Scrabble challenge rule reference",
+        "sortOrder": 110
+      }
+    ]
+  },
+  "catan": {
+    "summaryMd": "A resource trading and settlement building game where players race to ten victory points.",
+    "rulesSourceUrl": "https://www.catan.com/understand-catan/game-rules",
+    "sourceLabel": "CATAN: Game Rules",
+    "sourceLicenseLabel": "External publisher reference; rules text is original project wording",
+    "rulesMd": "## Objective\nBe the first player to have 10 or more victory points on your own turn. Points come from settlements, cities, certain development cards, Longest Road and Largest Army.\n\n## Materials\nUse the terrain hexes, sea frame, harbor pieces, number tokens, resource cards, development cards, building cost cards, roads, settlements, cities, robber and two dice from the base game.\n\n## Setup\nBuild the island using the chosen setup. Place number tokens on terrain hexes according to the setup guide, leaving the desert without a number. Put the robber on the desert. Give each player their roads, settlements and cities in one color.\n\n## Initial Placement\nPlayers place two starting settlements and one road adjacent to each settlement. Use the official placement order for the setup being played. Each settlement must be placed on an intersection, and no settlement may be placed adjacent to another settlement.\n\n## Starting Resources\nAfter the second starting settlement is placed, each player receives one resource card from each terrain hex adjacent to that second settlement, except the desert.\n\n## Turn Structure\nOn your turn, roll both dice for production, resolve the roll, trade if desired, build if desired and then pass the dice. Trading and building may be repeated in any order after production unless your group uses a stricter turn order.\n\n## Resource Production\nWhen the dice total matches a number token, each settlement adjacent to that hex produces one matching resource for its owner, and each adjacent city produces two. Hills produce brick, forest produces lumber, pasture produces wool, fields produce grain and mountains produce ore. The desert produces nothing.\n\n## Rolling A Seven\nWhen a 7 is rolled, players with more than seven resource cards discard half, rounded down according to the official rule. The active player moves the robber to a terrain hex and steals one random resource from one player with a settlement or city adjacent to that hex.\n\n## Robber\nA hex with the robber does not produce resources. Moving the robber can block production and creates the opportunity to steal from an adjacent opponent.\n\n## Domestic Trade\nOn your turn, you may trade resource cards with other players. Trades must involve the active player, and all agreed cards are exchanged immediately. Players may negotiate freely but cannot give resources away outside a trade unless the group allows a house rule.\n\n## Maritime Trade\nYou may trade with the bank at 4:1 by giving four identical resources for one resource of your choice. If you have a settlement or city on a harbor, you may use that harbor's better rate, such as 3:1 generic or 2:1 for a specific resource.\n\n## Building Roads\nA road costs brick and lumber. Roads are placed on edges connected to your existing roads, settlements or cities. Roads help expansion and can contribute to Longest Road.\n\n## Building Settlements\nA settlement costs brick, lumber, wool and grain. Place it on an empty intersection connected to one of your roads, obeying the distance rule: no settlement or city may be on an adjacent intersection. Each settlement is worth 1 victory point.\n\n## Building Cities\nA city costs ore and grain. Upgrade one of your settlements to a city, returning the settlement piece to your supply. A city is worth 2 victory points and produces two resources when adjacent hexes produce.\n\n## Development Cards\nA development card costs ore, wool and grain. Keep development cards hidden until played. You may not play a development card on the same turn you bought it, except for victory point cards which remain hidden and count when revealed to win.\n\n## Knights And Largest Army\nWhen you play a Knight card, move the robber and steal as if you had rolled a 7, but players do not discard for card count. The first player to have at least three played Knights and more than every other player receives Largest Army, worth 2 victory points. It can move to another player who exceeds that total.\n\n## Longest Road\nThe first player to build a continuous road of at least five segments, longer than every other player's road, receives Longest Road, worth 2 victory points. Opponent settlements or cities can interrupt road continuity.\n\n## Winning\nIf you reach at least 10 victory points during your own turn, reveal any needed victory point cards and announce the win. If another player appears to have 10 points outside their turn, they do not win until their own turn and only if they still have enough points then.",
+    "materialRequirements": {
+      "tiles": { "quantity": 1, "notes": "Use terrain hexes, frame pieces and harbor pieces." },
+      "cards": { "quantity": 1, "notes": "Use resource cards, development cards and building cost cards." },
+      "tokens": { "quantity": 1, "notes": "Use roads, settlements, cities, number tokens, robber and special cards." },
+      "dice": { "quantity": 2, "notes": "Use two six-sided dice for production rolls." }
+    },
+    "assets": [
+      {
+        "kind": "other",
+        "publicUrl": "https://www.catan.com/understand-catan/game-rules",
+        "sourceUrl": "https://www.catan.com/understand-catan/game-rules",
+        "credit": "CATAN GmbH",
+        "licenseLabel": "External publisher reference",
+        "contentType": "text/html",
+        "altText": "CATAN official game rules download page",
+        "sortOrder": 100
+      },
+      {
+        "kind": "other",
+        "publicUrl": "https://catanboard.com/en/rules/gettingStarted",
+        "sourceUrl": "https://catanboard.com/en/rules/gettingStarted",
+        "credit": "CATAN rules reference",
+        "licenseLabel": "External rules reference",
+        "contentType": "text/html",
+        "altText": "CATAN getting started rules reference",
+        "sortOrder": 110
+      }
+    ]
+  },
   "telestrations": {
     "summaryMd": "A drawing-and-guessing party game playable with paper and pens using player-written prompts.",
     "rulesSourceUrl": "https://en.wikipedia.org/wiki/Telestrations",

@@ -21,12 +21,15 @@ describe("game content overrides", () => {
   it("defines the production-ready seeded game set", () => {
     assert.deepEqual(Object.keys(overrides).sort(), [
       "backgammon",
+      "catan",
       "checkers",
       "chess",
       "codenames",
       "go",
       "just-one",
+      "monopoly",
       "pictionary",
+      "scrabble",
       "tateti",
       "telestrations",
       "the-resistance",
@@ -53,6 +56,12 @@ describe("game content overrides", () => {
     assert.ok(overrides.chess.rulesMd.length > 3000, "chess rules must be detailed enough to play");
     for (const expected of ["king", "queen", "rook", "bishop", "knight", "pawn", "castling", "en passant", "promotion", "checkmate", "stalemate"]) {
       assert.ok(chessRules.includes(expected), `chess rules must explain ${expected}`);
+    }
+  });
+
+  it("keeps newly curated complex games above short-summary length", () => {
+    for (const slug of ["catan", "monopoly", "scrabble"]) {
+      assert.ok(overrides[slug].rulesMd.length > 1800, `${slug} rules must be detailed enough to play`);
     }
   });
 });
